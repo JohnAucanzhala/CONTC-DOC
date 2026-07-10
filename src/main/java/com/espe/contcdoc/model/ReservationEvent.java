@@ -15,7 +15,7 @@ public final class ReservationEvent {
         this.id = id;
         this.passengerName = passengerName;
         this.price = price;
-        // para ele constructor
+        // para el constructorr
         this.emails = (emails == null)
                 ? Collections.emptyList()
                 : new ArrayList<>(emails);
@@ -34,7 +34,7 @@ public final class ReservationEvent {
     }
 
     public List<String> getEmails() {
-        // para  el getter
+        // para el getter
         return new ArrayList<>(emails);
     }
 
